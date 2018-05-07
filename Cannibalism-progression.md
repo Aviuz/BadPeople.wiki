@@ -3,12 +3,12 @@ Pawn will randomly gain Cannibal trait if eat human corpse, human meat, or eat a
 
 ### Chance of gaining cannibal trait formula
 ```
-ChanceBasic = 5% + Average(CorpseCount, FullCorpseEaten) * 2,2%
+ChanceBasic = 1% + Average(CorpseCount, FullCorpseEaten) * 0,5%
     or
-ChanceBasic = 5% + CorpseCount * 1,1% + FullCorpseEaten * 2,2%
+ChanceBasic = 1% + CorpseCount * 0,25% + FullCorpseEaten * 0,25%
 
-If ChanceBasic is greater than 90%
-    Chance = 90%
+If ChanceBasic is greater than 20%
+    Chance = 20%
 else
     Chance = ChanceBasic
 ```
@@ -19,44 +19,51 @@ Table below is displaying chance of gaining trait for each full human meal. Full
 First chance is probability of becoming cannibal at specific moment. Second chance is probability that pawn will become cannibal counting from very beginning (for more information [read about conditional probability](https://en.wikipedia.org/wiki/Conditional_probability)).
 
 Full human meals | Chance of becoming cannibal | Chance of being cannibal at this point
----------------- | --------------------------- | -----------------------------------
-0 | 0,05 | 0,05
-1 | 0,072 | 0,1184
-2 | 0,094 | 0,2012704
-3 | 0,116 | 0,293923034
-4 | 0,138 | 0,391361655
-5 | 0,16 | 0,48874379
-6 | 0,182 | 0,58179242
-7 | 0,204 | 0,667106767
-8 | 0,226 | 0,742340637
-9 | 0,248 | 0,806240159
-10 | 0,27 | 0,858555316
-11 | 0,292 | 0,899857164
-12 | 0,314 | 0,931302014
-13 | 0,336 | 0,954384538
-14 | 0,358 | 0,970714873
-15 | 0,38 | 0,981843221
-16 | 0,402 | 0,989142246
-17 | 0,424 | 0,993745934
-18 | 0,446 | 0,996535247
-19 | 0,468 | 0,998156752
-20 | 0,49 | 0,999059943
-21 | 0,512 | 0,999541252
-22 | 0,534 | 0,999786224
-23 | 0,556 | 0,999905083
-24 | 0,578 | 0,999959945
-25 | 0,6 | 0,999983978
-26 | 0,622 | 0,999993944
-27 | 0,644 | 0,999997844
-28 | 0,666 | 0,99999928
-29 | 0,688 | 0,999999775
-30 | 0,71 | 0,999999935
-31 | 0,732 | 0,999999983
-32 | 0,754 | 0,999999996
-33 | 0,776 | 0,999999999
-34 | 0,798 | 0,999999999+
-35 | 0,82 | 0,999999999+
-36 | 0,842 | 0,999999999+
-37 | 0,864 | 0,999999999+
-38 | 0,886 | 0,999999999+
-39 | 0,900 | 0,999999999+
+---------------- | --------------------------- | --------------------------------------
+1 | 1,50% | 2,49%
+2 | 2,00% | 4,44%
+3 | 2,50% | 6,82%
+4 | 3,00% | 9,62%
+5 | 3,50% | 12,78%
+6 | 4,00% | 16,27%
+7 | 4,50% | 20,04%
+8 | 5,00% | 24,04%
+9 | 5,50% | 28,22%
+10 | 6,00% | 32,52%
+11 | 6,50% | 36,91%
+12 | 7,00% | 41,32%
+13 | 7,50% | 45,73%
+14 | 8,00% | 50,07%
+15 | 8,50% | 54,31%
+16 | 9,00% | 58,42%
+17 | 9,50% | 62,37%
+18 | 10,00% | 66,14%
+19 | 10,50% | 69,69%
+20 | 11,00% | 73,03%
+21 | 11,50% | 76,13%
+22 | 12,00% | 78,99%
+23 | 12,50% | 81,62%
+24 | 13,00% | 84,01%
+25 | 13,50% | 86,17%
+26 | 14,00% | 88,10%
+27 | 14,50% | 89,83%
+28 | 15,00% | 91,35%
+29 | 15,50% | 92,69%
+30 | 16,00% | 93,86%
+31 | 16,50% | 94,88%
+32 | 17,00% | 95,75%
+33 | 17,50% | 96,49%
+34 | 18,00% | 97,12%
+35 | 18,50% | 97,66%
+36 | 19,00% | 98,10%
+37 | 19,50% | 98,47%
+38 | 20,00% | 98,78%
+39 | 20,00% | 99,02%
+40 | 20,00% | 99,22%
+41 | 20,00% | 99,37%
+42 | 20,00% | 99,50%
+43 | 20,00% | 99,60%
+
+### Density of becoming cannibal
+This graph is showing how common are numbers of full human meals after pawn is becoming cannibal. Higher value for X number mean that more pawns will become cannibal after X meals.
+![](https://raw.githubusercontent.com/Aviuz/BadPeople/master/Images/Density.png "Density of becoming cannibal")
