@@ -1,4 +1,3 @@
-# Morality progression
 Every pawn has a hidden progression bar working similar to needs system. For certain action he will advance in specified direction.
 
 ![](https://raw.githubusercontent.com/Aviuz/BadPeople/master/Images/Karma%20system.png "graph displaying concept of morality progression")
