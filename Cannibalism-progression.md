@@ -1,4 +1,3 @@
-# Cannibalism progression
 Pawn will randomly gain Cannibal trait if eat human corpse, human meat, or eat a meal with human meat ingredient. Chance is improved with every meal mentioned above.
 
 ### Chance of gaining cannibal trait formula
