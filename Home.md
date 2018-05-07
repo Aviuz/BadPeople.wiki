@@ -1,1 +1,3 @@
-Welcome to the BadPeople wiki!
+Table of contents
+* [Morality progression](Morality progression)
+* [Cannibalism progression](Cannibalism progression)
